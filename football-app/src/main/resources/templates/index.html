@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Футбольное приложение</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        .hero-section {
+            background: linear-gradient(135deg, #0d6efd 0%, #0dcaf0 100%);
+            color: white;
+            padding: 80px 0;
+            margin-bottom: 40px;
+        }
+        .feature-card {
+            transition: transform 0.3s ease;
+            border: none;
+            border-radius: 15px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        .feature-card:hover {
+            transform: translateY(-5px);
+        }
+        .navbar-brand {
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+        <a class="navbar-brand" href="/">
+            <i class="fas fa-futbol me-2"></i>Футбольное приложение
+        </a>
+    </div>
+</nav>
+
+<div class="hero-section text-center">
+    <div class="container">
+        <h1 class="display-4 fw-bold mb-4">Добро пожаловать в футбольное приложение!</h1>
+        <p class="lead mb-4">Управляйте футбольными данными с легкостью</p>
+    </div>
+</div>
+
+<div class="container">
+    <div class="row g-4">
+        <div class="col-md-3">
+            <div class="card feature-card h-100 text-center">
+                <div class="card-body">
+                    <i class="fas fa-trophy fa-3x mb-3 text-primary"></i>
+                    <h5 class="card-title">Лиги</h5>
+                    <p class="card-text">Управление футбольными лигами</p>
+                    <a href="/leagues" class="btn btn-primary">Перейти</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card feature-card h-100 text-center">
+                <div class="card-body">
+                    <i class="fas fa-users fa-3x mb-3 text-success"></i>
+                    <h5 class="card-title">Команды</h5>
+                    <p class="card-text">Управление футбольными командами</p>
+                    <a href="/teams" class="btn btn-success">Перейти</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card feature-card h-100 text-center">
+                <div class="card-body">
+                    <i class="fas fa-user fa-3x mb-3 text-info"></i>
+                    <h5 class="card-title">Игроки</h5>
+                    <p class="card-text">Управление игроками</p>
+                    <a href="/players" class="btn btn-info">Перейти</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card feature-card h-100 text-center">
+                <div class="card-body">
+                    <i class="fas fa-stadium fa-3x mb-3 text-warning"></i>
+                    <h5 class="card-title">Стадионы</h5>
+                    <p class="card-text">Управление стадионами</p>
+                    <a href="/stadiums" class="btn btn-warning">Перейти</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card feature-card h-100 text-center">
+                <div class="card-body">
+                    <i class="fas fa-whistle fa-3x mb-3 text-danger"></i>
+                    <h5 class="card-title">Тренеры</h5>
+                    <p class="card-text">Управление тренерами</p>
+                    <a href="/coaches" class="btn btn-danger">Перейти</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card feature-card h-100 text-center">
+                <div class="card-body">
+                    <i class="fas fa-exchange-alt fa-3x mb-3 text-secondary"></i>
+                    <h5 class="card-title">Трансферы</h5>
+                    <p class="card-text">Управление трансферами</p>
+                    <a href="/transfers" class="btn btn-secondary">Перейти</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card feature-card h-100 text-center">
+                <div class="card-body">
+                    <i class="fas fa-futbol fa-3x mb-3 text-dark"></i>
+                    <h5 class="card-title">Голы</h5>
+                    <p class="card-text">Управление голами</p>
+                    <a href="/goals" class="btn btn-dark">Перейти</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card feature-card h-100 text-center">
+                <div class="card-body">
+                    <i class="fas fa-gamepad fa-3x mb-3 text-primary"></i>
+                    <h5 class="card-title">Матчи</h5>
+                    <p class="card-text">Управление матчами</p>
+                    <a href="/matches" class="btn btn-primary">Перейти</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<footer class="bg-dark text-white text-center py-4 mt-5">
+    <div class="container">
+        <p>&copy; 2024 Футбольное приложение. Все права защищены.</p>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
